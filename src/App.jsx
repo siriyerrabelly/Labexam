@@ -8,7 +8,7 @@ function App() {
   };
 
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
+    <div style={{ textAlign: "center", marginTop: "30px" }}>
       <h1>Increment Counter</h1>
       <h2>{count}</h2>
 
